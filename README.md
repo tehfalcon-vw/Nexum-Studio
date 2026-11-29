@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/nexum-studio-icon.png" width="180" alt="Nexum Studio application icon">
+</p>
+
 <h1 align="center">Nexum Studio</h1>
 
 <p align="center">

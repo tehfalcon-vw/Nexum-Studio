@@ -85,7 +85,7 @@ Drivers are installed separately and are not included with Nexum Studio.
 | ESP32 / Macchina A0 CAN Bridge, USB or BLE | Diagnostics, logging, identification, guided routines, and supported ISO-TP/UDS flashing; no raw-CAN TP2.0 or K-line |
 | VNCI 6154A | Supported 500 kbit request-level ISO-TP/UDS diagnostics, logging, routines, and flashing |
 | FTDI cable | CAN diagnostics, logging, and supported programming through the cable's protocols; K-line identification/programming for supported controllers. |
-| Autel MaxiVCI VCI200 | Installed Windows driver integration. Physical adapter validation is pending. |
+| Autel MaxiVCI VCI200 | Installed Windows driver integration. |
 | Common BLE OBD adapters | Generic OBD diagnostics only |
 
 ## Safety

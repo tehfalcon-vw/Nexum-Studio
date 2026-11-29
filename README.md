@@ -12,10 +12,10 @@ Submit Bugs/Issues [Here](https://github.com/tehfalcon-vw/Nexum-Studio/issues/ne
 
 | Platform | Download | Requirements |
 | --- | --- | --- |
-| macOS Apple silicon | [Nexum-Studio-macOS-arm64-v1.3.1.zip](https://github.com/tehfalcon-vw/Nexum-Studio/releases/download/v1.3.1/Nexum-Studio-macOS-arm64-v1.3.1.zip) | Apple silicon, macOS 14 or newer |
-| macOS Intel | [Nexum-Studio-macOS-x86_64-v1.3.1.zip](https://github.com/tehfalcon-vw/Nexum-Studio/releases/download/v1.3.1/Nexum-Studio-macOS-x86_64-v1.3.1.zip) | Intel Mac, macOS 14 or newer |
-| Windows x64 | [Nexum-Studio-Windows-x64-v1.3.1.exe](https://github.com/tehfalcon-vw/Nexum-Studio/releases/download/v1.3.1/Nexum-Studio-Windows-x64-v1.3.1.exe) | Windows 11 x64, Intel or AMD processor |
-| Windows ARM64 | [Nexum-Studio-Windows-arm64-v1.3.1.exe](https://github.com/tehfalcon-vw/Nexum-Studio/releases/download/v1.3.1/Nexum-Studio-Windows-arm64-v1.3.1.exe) | Windows 11 ARM64 |
+| macOS Apple silicon | [Nexum-Studio-macOS-arm64-v1.3.2.zip](https://github.com/tehfalcon-vw/Nexum-Studio/releases/download/v1.3.2/Nexum-Studio-macOS-arm64-v1.3.2.zip) | Apple silicon, macOS 14 or newer |
+| macOS Intel | [Nexum-Studio-macOS-x86_64-v1.3.2.zip](https://github.com/tehfalcon-vw/Nexum-Studio/releases/download/v1.3.2/Nexum-Studio-macOS-x86_64-v1.3.2.zip) | Intel Mac, macOS 14 or newer |
+| Windows x64 | [Nexum-Studio-Windows-x64-v1.3.2.exe](https://github.com/tehfalcon-vw/Nexum-Studio/releases/download/v1.3.2/Nexum-Studio-Windows-x64-v1.3.2.exe) | Windows 11 x64, Intel or AMD processor |
+| Windows ARM64 | [Nexum-Studio-Windows-arm64-v1.3.2.exe](https://github.com/tehfalcon-vw/Nexum-Studio/releases/download/v1.3.2/Nexum-Studio-Windows-arm64-v1.3.2.exe) | Windows 11 ARM64 |
 
 **macOS:** Choose the ZIP for your Mac’s processor, extract it, and open **Nexum Studio.app**. The Apple silicon and Intel builds are signed with Developer ID and notarized by Apple.
 
@@ -46,6 +46,7 @@ Start with the [Nexum Studio XDF template](examples/Nexum-Studio-Custom-Definiti
 - Gateway module discovery and module diagnostics: DTCs, identification, measuring values, diagnostic sessions, security access, coding/long coding, adaptations, basic settings, output tests, factory firmware flashing, and dataset loading where supported
 - Vehicle Backup and identity-matched Restore Vehicle workflows
 - Guided MQB DSG Basic Settings and wastegate relearn
+- **Dataset Editor** under Utilities, with named controls for verified layouts, gateway drive profiles, and raw hex editing. Exports create a separate copy and validate its checksum.
 - MSTRO and STT decrypt tools and Simos unlock-file preparation
 
 ## Work in Progress
@@ -80,6 +81,7 @@ Drivers are installed separately and are not included with Nexum Studio.
 | ESP32 / Macchina A0 CAN Bridge, USB or BLE | Diagnostics, logging, identification, guided routines, and supported ISO-TP/UDS flashing; no raw-CAN TP2.0 or K-line |
 | VNCI 6154A | Supported 500 kbit request-level ISO-TP/UDS diagnostics, logging, routines, and flashing |
 | FTDI cable | CAN diagnostics, logging, and supported programming through the cable's protocols; K-line identification/programming for supported controllers. |
+| Autel MaxiVCI VCI200 | Installed Windows driver integration. Physical adapter validation is pending. |
 | Common BLE OBD adapters | Generic OBD diagnostics only |
 
 ## Safety

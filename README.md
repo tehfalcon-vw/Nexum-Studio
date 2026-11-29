@@ -2,6 +2,12 @@
   <img src="assets/nexum-studio-icon.png" width="180" alt="Nexum Studio application icon">
 </p>
 
+<p align="center">
+  <a href="https://macpip.com/apps/nexum-studio?ref=badge">
+    <img src="https://macpip.com/badge/nexum-studio.svg" height="58" alt="Listed on MacPip">
+  </a>
+</p>
+
 <h1 align="center">Nexum Studio</h1>
 
 <p align="center">

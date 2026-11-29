@@ -21,7 +21,7 @@ Submit Bugs/Issues [Here](https://github.com/tehfalcon-vw/Nexum-Studio/issues/ne
 | Windows x64 | [Nexum-Studio-Windows-x64-v1.3.1.exe](https://github.com/tehfalcon-vw/Nexum-Studio/releases/download/v1.3.1/Nexum-Studio-Windows-x64-v1.3.1.exe) | Windows 11 x64, Intel or AMD processor |
 | Windows ARM64 | [Nexum-Studio-Windows-arm64-v1.3.1.exe](https://github.com/tehfalcon-vw/Nexum-Studio/releases/download/v1.3.1/Nexum-Studio-Windows-arm64-v1.3.1.exe) | Windows 11 ARM64 |
 
-**macOS:** Choose the ZIP for your Mac’s processor, extract it, and open **Nexum Studio.app**. The application is ad-hoc signed for integrity but is not Apple-notarized. On first launch, macOS may require an explicit **Open** from Finder's shortcut menu, or **Open Anyway** in System Settings → Privacy & Security.
+**macOS:** Choose the ZIP for your Mac’s processor, extract it, and open **Nexum Studio.app**. The Apple silicon and Intel builds are signed with Developer ID and notarized by Apple. If you installed v1.3.1 before notarization, download and extract it again to get the notarized build.
 
 **Windows:** Download and run the portable EXE for your architecture. It includes the application, runtime, resources, and helpers. Interface drivers are installed separately.
 

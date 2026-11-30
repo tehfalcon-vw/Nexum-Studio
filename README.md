@@ -55,16 +55,9 @@ Start with the [Nexum Studio XDF template](examples/Nexum-Studio-Custom-Definiti
 
 ## Work in Progress
 
-- ECU Read/Dump
-- MQB Light Configuration Utility
 - MQB 2Q0 Camera Patcher
 - MQB Gateway Patcher
 - MQB & PQ Radar Patcher
-- PQ EPS Patcher
-- PQ TRW450 Patcher
-- PQ BCM EEPROM Editor
-- VAG Dashboard EEPROM Editor
-- VAS5054A VCI Support
 
 ## VCI support
 

@@ -51,6 +51,8 @@ Start with the [Nexum Studio XDF template](examples/Nexum-Studio-Custom-Definiti
 - Vehicle Backup and identity-matched Restore Vehicle workflows
 - Guided MQB DSG Basic Settings and wastegate relearn
 - **Dataset Editor** under Utilities, with named controls for verified layouts, gateway drive profiles, and raw hex editing. Exports create a separate copy and validate its checksum.
+- PQ Dashboard Editor
+- PQ BCM EEPROM Editor
 - MSTRO and STT decrypt tools and Simos unlock-file preparation
 
 ## Work in Progress

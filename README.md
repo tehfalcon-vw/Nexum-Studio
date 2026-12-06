@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/nexum-studio-icon.png" width="180" alt="Nexum Studio application icon">
+  <img src="assets/nexum-studio-icon.png" width="180" alt="Nexum application icon">
 </p>
 
-<h1 align="center">Nexum Studio</h1>
+<h1 align="center">Nexum</h1>
 
 <p align="center">
   A tuning, diagnostics, logging, and quick utility workspace for VAG Group vehicles on macOS and Windows.
@@ -10,18 +10,18 @@
 
 ## Download
 
-Download **Nexum Studio** from the [latest release](https://github.com/tehfalcon-vw/Nexum-Studio/releases/latest).
+Download **Nexum** from the [latest release](https://github.com/tehfalcon-vw/Nexum-Studio/releases/latest).
 
 Submit Bugs/Issues [Here](https://github.com/tehfalcon-vw/Nexum-Studio/issues/new?template=bug_report.md).
 
 | Platform | Download | Requirements |
 | --- | --- | --- |
-| macOS Apple silicon | [Nexum-Studio-macOS-arm64-v1.3.7.zip](https://github.com/tehfalcon-vw/Nexum-Studio/releases/download/v1.3.7/Nexum-Studio-macOS-arm64-v1.3.7.zip) | Apple silicon, macOS 14 or newer |
-| macOS Intel | [Nexum-Studio-macOS-x86_64-v1.3.7.zip](https://github.com/tehfalcon-vw/Nexum-Studio/releases/download/v1.3.7/Nexum-Studio-macOS-x86_64-v1.3.7.zip) | Intel Mac, macOS 14 or newer |
-| Windows x64 | [Nexum-Studio-Windows-x64-v1.3.7.exe](https://github.com/tehfalcon-vw/Nexum-Studio/releases/download/v1.3.7/Nexum-Studio-Windows-x64-v1.3.7.exe) | Windows 11 x64, Intel or AMD processor |
-| Windows ARM64 | [Nexum-Studio-Windows-arm64-v1.3.7.exe](https://github.com/tehfalcon-vw/Nexum-Studio/releases/download/v1.3.7/Nexum-Studio-Windows-arm64-v1.3.7.exe) | Windows 11 ARM64 |
+| macOS Apple silicon | [Nexum-Studio-macOS-arm64-v1.3.8.zip](https://github.com/tehfalcon-vw/Nexum-Studio/releases/download/v1.3.8/Nexum-Studio-macOS-arm64-v1.3.8.zip) | Apple silicon, macOS 14 or newer |
+| macOS Intel | [Nexum-Studio-macOS-x86_64-v1.3.8.zip](https://github.com/tehfalcon-vw/Nexum-Studio/releases/download/v1.3.8/Nexum-Studio-macOS-x86_64-v1.3.8.zip) | Intel Mac, macOS 14 or newer |
+| Windows x64 | [Nexum-Studio-Windows-x64-v1.3.8.exe](https://github.com/tehfalcon-vw/Nexum-Studio/releases/download/v1.3.8/Nexum-Studio-Windows-x64-v1.3.8.exe) | Windows 11 x64, Intel or AMD processor |
+| Windows ARM64 | [Nexum-Studio-Windows-arm64-v1.3.8.exe](https://github.com/tehfalcon-vw/Nexum-Studio/releases/download/v1.3.8/Nexum-Studio-Windows-arm64-v1.3.8.exe) | Windows 11 ARM64 |
 
-**macOS:** Choose the ZIP for your Mac’s processor, extract it, and open **Nexum Studio.app**. The Apple silicon and Intel builds are signed with Developer ID and notarized by Apple.
+**macOS:** Choose the ZIP for your Mac’s processor, extract it, and open **Nexum.app**. The Apple silicon and Intel builds are signed with Developer ID and notarized by Apple.
 
 **Windows:** Download and run the portable EXE for your architecture. It includes the application, runtime, resources, and helpers. Interface drivers are installed separately.
 
@@ -29,7 +29,7 @@ SHA-256 checksums are included with each release. Windows and macOS share the sa
 
 ## Custom definitions
 
-Start with the [Nexum Studio XDF template](examples/Nexum-Studio-Custom-Definition.xdf). Save a copy with an `.xdf` extension, open the corresponding tune in Nexum Studio, and choose **Load Custom Definition…** or **File → Import definition** on Windows.
+Start with the [Nexum XDF template](examples/Nexum-Studio-Custom-Definition.xdf). Save a copy with an `.xdf` extension, open the corresponding tune in Nexum, and choose **Load Custom Definition…** or **File → Import definition** on Windows.
 
 - Put the entries in the order you want to browse them. Use `CATEGORY` in the header and `CATEGORYMEM` on each entry for your own group names.
 - Replace the example addresses with zero-based byte offsets in your exact BIN. The example offsets are placeholders. Use a scratch BIN of at least 772 bytes to open all three examples as written.
@@ -71,7 +71,7 @@ Windows driver requirements:
 - **OpenPort 2.0 driver required** for Tactrix OpenPort 2.0.
 - **FTDI driver required** for the supported FTDI cable.
 
-Drivers are installed separately and are not included with Nexum Studio.
+Drivers are installed separately and are not included with Nexum.
 
 | Interface | Supported use |
 | --- | --- |
@@ -85,13 +85,13 @@ Drivers are installed separately and are not included with Nexum Studio.
 
 ## Safety
 
-Nexum Studio can change safety-critical controller data. Incorrect tuning, flashing, coding, adaptations, basic settings, or output tests can damage hardware, prevent a vehicle from starting, or change vehicle behavior and functionality. Use stable battery support, confirm the exact controller and software identity, keep recoverable originals, and follow the vehicle manufacturer's workshop procedures. You are responsible for every operation performed with the application.
+Nexum can change safety-critical controller data. Incorrect tuning, flashing, coding, adaptations, basic settings, or output tests can damage hardware, prevent a vehicle from starting, or change vehicle behavior and functionality. Use stable battery support, confirm the exact controller and software identity, keep recoverable originals, and follow the vehicle manufacturer's workshop procedures. You are responsible for every operation performed with the application.
 
 *This application is not affiliated with, endorsed by, or associated with Volkswagen AG or its subsidiaries.*
 
 ## Open-source material and credits
 
-Nexum Studio includes or derives portions of its contained support from the following projects. Applicable license texts and notices are included with the application. Corresponding open-source support material is included inside the macOS bundle and the Windows portable EXE's bundled `OpenSource` folder.
+Nexum includes or derives portions of its contained support from the following projects. Applicable license texts and notices are included with the application. Corresponding open-source support material is included inside the macOS bundle and the Windows portable EXE's bundled `OpenSource` folder.
 
 - [MEDC17 Checksum Tool](https://github.com/ConnorHowell/medc17-checksum-tool), Connor Howell — MIT
 - [ME7Sum](https://github.com/nyetlabs/ME7Sum), 360trev and nyet — BSD-style license
@@ -114,7 +114,7 @@ Nexum Studio includes or derives portions of its contained support from the foll
 
 ## License
 
-Nexum Studio is forever free. 
+Nexum is forever free. 
 Any sale, commercial distribution, or non-credited claiming of the developer and open source material developers is strictly prohibited. 
 
 THE SOFTWARE HERE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR

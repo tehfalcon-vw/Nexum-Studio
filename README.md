@@ -16,10 +16,10 @@ Submit Bugs/Issues [Here](https://github.com/tehfalcon-vw/Nexum-Studio/issues/ne
 
 | Platform | Download | Requirements |
 | --- | --- | --- |
-| macOS Apple silicon | [Nexum-macOS-arm64-v1.3.9.zip](https://github.com/tehfalcon-vw/Nexum-Studio/releases/download/v1.3.9/Nexum-macOS-arm64-v1.3.9.zip) | Apple silicon, macOS 14 or newer |
-| macOS Intel | [Nexum-macOS-x86_64-v1.3.9.zip](https://github.com/tehfalcon-vw/Nexum-Studio/releases/download/v1.3.9/Nexum-macOS-x86_64-v1.3.9.zip) | Intel Mac, macOS 14 or newer |
-| Windows x64 | [Nexum-Windows-x64-v1.3.9.exe](https://github.com/tehfalcon-vw/Nexum-Studio/releases/download/v1.3.9/Nexum-Windows-x64-v1.3.9.exe) | Windows 11 x64, Intel or AMD processor |
-| Windows ARM64 | [Nexum-Windows-arm64-v1.3.9.exe](https://github.com/tehfalcon-vw/Nexum-Studio/releases/download/v1.3.9/Nexum-Windows-arm64-v1.3.9.exe) | Windows 11 ARM64 |
+| macOS Apple silicon | [Nexum-macOS-arm64-v1.3.10.zip](https://github.com/tehfalcon-vw/Nexum-Studio/releases/download/v1.3.10/Nexum-macOS-arm64-v1.3.10.zip) | Apple silicon, macOS 14 or newer |
+| macOS Intel | [Nexum-macOS-x86_64-v1.3.10.zip](https://github.com/tehfalcon-vw/Nexum-Studio/releases/download/v1.3.10/Nexum-macOS-x86_64-v1.3.10.zip) | Intel Mac, macOS 14 or newer |
+| Windows x64 | [Nexum-Windows-x64-v1.3.10.exe](https://github.com/tehfalcon-vw/Nexum-Studio/releases/download/v1.3.10/Nexum-Windows-x64-v1.3.10.exe) | Windows 11 x64, Intel or AMD processor |
+| Windows ARM64 | [Nexum-Windows-arm64-v1.3.10.exe](https://github.com/tehfalcon-vw/Nexum-Studio/releases/download/v1.3.10/Nexum-Windows-arm64-v1.3.10.exe) | Windows 11 ARM64 |
 
 **macOS:** Choose the ZIP for your Mac’s processor, extract it, and open **Nexum.app**. The Apple silicon and Intel builds are signed with Developer ID and notarized by Apple.
 
